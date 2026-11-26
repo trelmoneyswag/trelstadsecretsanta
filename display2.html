@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel ="stylesheet" href="style.css">
+   <style>
+* {box-sizing: border-box}
+
+/* Set height of body and the document to 100% */
+body, html {
+  height: 100%;
+  margin: 100px;
+  font-family: Arial;
+}
+
+/* Style tab links */
+.tablink {
+  background-color: #555;
+  color: white;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  font-size: 17px;
+  width: 25%;
+}
+
+.tablink:hover {
+  background-color: #777;
+}
+
+/* Style the tab content (and add height:100% for full page content) */
+.tabcontent {
+  color: white;
+  display: none;
+  padding: 100px 20px;
+  height: 100%;
+  margin-top: 100px;
+}
+
+
+</style>
+</head>
+
+<body>
+        <input id="nameInput" type="text" placeholder="Enter your name">
+  <button id="showBtn" type="button">Show Message</button>
+  <p id="message"></p>
+</body>
+<script>
+
+const messages = {
+      andrea: "You are giving to Bill",
+      audrey: "You are giving to Derek",
+      bill: "You are giving to Cady",
+      brian: "You are giving to  Ellie",
+      cady: "You are giving to T",
+      derek: "You are giving to Audrey",
+        ellie: "You are giving to Brian",
+        emmy: "You are giving to Matt",
+        graham: "You are giving to Emmy",
+        jeremy: "You are giving to Lizzy",
+        lindsay: "You are giving to Piper",
+        lizzy: "You are giving to Thea",
+        matt: "You are giving to Lindsay",
+        piper: "You are giving to Andrea",
+        grandma: "You are giving to Graham",
+        T: "You are giving to Graham",
+        barbara: "You are giving to Graham",
+        thea: "You are giving to Trel",
+        trel: "You are giving to Jeremy"
+    };
+    const defaultMessage = "Try again. type your name in all lowercase.";
+
+    document.getElementById("showBtn").addEventListener("click", () => {
+      const name = document.getElementById("nameInput").value.trim().toLowerCase();
+      const output = document.getElementById("message");
+      output.textContent = messages[name] || defaultMessage;
+    });
+  </script>

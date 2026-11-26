@@ -5,7 +5,6 @@
         "Andrea",
         "Thea",
         "Graham",
-        "Julie",
         "Lizzy",
         "Ellie",
         "Bill",
@@ -33,11 +32,6 @@
                 "Matt"
             ],
             "Graham": [
-                "Ellie",
-                "Lizzy",
-                "Bill"
-            ],
-            "Julie": [
                 "Ellie",
                 "Lizzy",
                 "Bill"
@@ -75,10 +69,6 @@
         ],
         "spouses": [
             [
-                "Graham",
-                "Julie"
-            ],
-            [
                 "Brian",
                 "Piper"
             ],
@@ -115,64 +105,23 @@
             "Trel": "Graham"
         },
         "2026": {
-            "Andrea": "Lindsay",
-            "Audrey": "Julie",
-            "Bill": "Emmy",
-            "Brian": "T",
-            "Cady": "Thea",
-            "Derek": "Piper",
-            "Ellie": "Cady",
-            "Emmy": "Andrea",
-            "Graham": "Trel",
-            "Jeremy": "Brian",
-            "Julie": "Matt",
-            "Lindsay": "Ellie",
-            "Lizzy": "Jeremy",
-            "Matt": "Lizzy",
-            "Piper": "Graham",
-            "T": "Audrey",
-            "Thea": "Bill",
-            "Trel": "Derek"
-        },
-        "2027": {
-            "Andrea": "T",
-            "Audrey": "Cady",
-            "Bill": "Andrea",
-            "Brian": "Graham",
-            "Cady": "Audrey",
-            "Derek": "Jeremy",
-            "Ellie": "Lindsay",
-            "Emmy": "Julie",
-            "Graham": "Brian",
-            "Jeremy": "Ellie",
-            "Julie": "Piper",
-            "Lindsay": "Matt",
+            "Andrea": "Bill",
+            "Audrey": "Derek",
+            "Bill": "Cady",
+            "Brian": "Ellie",
+            "Cady": "T",
+            "Derek": "Audrey",
+            "Ellie": "Brian",
+            "Emmy": "Matt",
+            "Graham": "Emmy",
+            "Jeremy": "Lizzy",
+            "Lindsay": "Piper",
             "Lizzy": "Thea",
-            "Matt": "Derek",
-            "Piper": "Emmy",
-            "T": "Bill",
-            "Thea": "Trel",
-            "Trel": "Lizzy"
-        },
-        "2028": {
-            "Andrea": "Ellie",
-            "Audrey": "Trel",
-            "Bill": "Derek",
-            "Brian": "Lizzy",
-            "Cady": "Emmy",
-            "Derek": "T",
-            "Ellie": "Audrey",
-            "Emmy": "Bill",
-            "Graham": "Cady",
-            "Jeremy": "Piper",
-            "Julie": "Thea",
-            "Lindsay": "Graham",
-            "Lizzy": "Matt",
-            "Matt": "Jeremy",
+            "Matt": "Lindsay",
             "Piper": "Andrea",
-            "T": "Lindsay",
-            "Thea": "Brian",
-            "Trel": "Julie"
+            "T": "Graham",
+            "Thea": "Trel",
+            "Trel": "Jeremy"
         }
     }
 }
